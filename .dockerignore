@@ -1,0 +1,8 @@
+.git
+.idea
+.mvn
+target
+gestion-produits-mobile/node_modules
+gestion-produits-mobile/.expo
+gestion-produits-mobile/dist
+*.iml

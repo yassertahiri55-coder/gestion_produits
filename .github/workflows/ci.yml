@@ -1,0 +1,20 @@
+name: Mon premier workflow
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  premier-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Afficher un message
+        run: echo "Bonjour Yasser !"
+
+      - name: Afficher la date
+        run: date
+
+      - name: Afficher le systeme
+        run: uname -a
